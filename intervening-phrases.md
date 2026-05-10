@@ -53,27 +53,6 @@ Kadang penyela tidak diapit koma, tapi dimulai dengan kata depan (*prepositions*
 Ini adalah jebakan paling umum di ujian:
 1. *Budi **and** Ani **are** coming.* (Subjek menjadi jamak karena dihubungkan *And*).
 2. *Budi, **as well as** Ani, **is** coming.* (Subjek tetap tunggal karena fokus hanya pada *Budi*, Ani hanya "bonus" informasi).
-
-
-
-
-
-
-## 6. Relative Clause (Who / That / Which)
-Kata kerja di dalam anak kalimat (*Relative Clause*) harus mengikuti kata benda yang dijelaskan tepat di depannya (**Metode Panah**).
-
-### Pola Dasar:
-- ✅ *The **man** [who **lives** here] **is** kind.* (Who -> Man = Tunggal)
-- ✅ *The **men** [who **live** here] **are** kind.* (Who -> Men = Jamak)
-
-### Jebakan "One of the... who":
-1. **Pola Umum (Fokus ke Kelompok):**
-   - *He is one of the **employees** [who **work** hard].* (Who -> employees = Jamak)
-2. **Pola Spesifik (The Only One):**
-   - *He is the **only one** of the employees [who **works** hard].* (The only one = Tunggal)
-
----
-
 ## 💡 Quick Tips untuk Ujian
 1. **Temukan Verb Utama:** Cari kata kerjanya dulu, baru cari siapa "Bos" (Subjek) yang bertanggung jawab.
 2. **Coret Penyela:** Buang informasi dalam koma atau setelah *preposition* untuk melihat subjek dengan jelas.
