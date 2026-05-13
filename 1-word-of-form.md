@@ -37,6 +37,17 @@ Tempatnya di: Sebelum Noun atau setelah *to be* (is/am/are/was/were).
 | **-ful** | *Powerful, Successful* | Penuh dengan kualitas tertentu. |
 | **-ous** | *Continuous, Dangerous* | Memiliki karakteristik tertentu. |
 
+### ⚠️ WARNING: The "-al" Deception (Noun vs Adjective)
+Kebanyakan kata berakhiran **-al** adalah Adjective (misal: *Additional, Professional*). Namun, dalam TOEIC, beberapa kata **-al** adalah **Noun** murni:
+
+1. **Proposal** (Usulan)
+2. **Approval** (Persetujuan)
+3. **Disposal** (Ketersediaan)
+4. **Renewal** (Perpanjangan)
+5. **Arrival** (Kedatangan)
+
+**Cara Identifikasi:**
+Jika kata berakhiran **-al** berada tepat setelah *Possessive* (*my, your, their*) dan TIDAK ada kata benda lain setelahnya, maka kata tersebut adalah **Noun**.
 ---
 
 ## 3. Adverb (Kata Keterangan) - "The Multiplier"
@@ -90,4 +101,23 @@ Gunakan tabel ini untuk melihat perubahan bentuk kata secara langsung.
    - `To` + `_____` -> **Verb 1**.
 
 ---
-*Created for GitHub Repo - TOEIC Mastery Notes*
+
+## 7. Verb vs Noun
+
+Waspadai kata dengan akar yang sama. Perhatikan "tetangga" di kiri dan kanan titik-titik untuk menentukan kelas kata.
+
+### Tabel Perubahan Verb ke Noun
+| Verb (Tindakan) | Noun (Konsep/Benda) | Suffix Verb |
+| :--- | :--- | :--- |
+| Notify | Notification | -ify |
+| Organize | Organization | -ize |
+| Propose | Proposal | -al (Jebakan!) |
+| Approve | Approval | -al (Jebakan!) |
+| Participate | Participation | -ate |
+
+### Strategi Penempatan:
+1. **Pilih Verb jika:** Terletak setelah Subjek atau setelah modal (*will, should, can*) dan *to-infinitive*.
+2. **Pilih Noun jika:** Terletak setelah artikel (*a, an, the*), setelah *preposition* (*of, in, for*), atau setelah kata ganti kepemilikan (*my, your, his, her, its, our, their*).
+
+---
+
