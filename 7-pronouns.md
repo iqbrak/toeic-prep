@@ -57,9 +57,36 @@ Gunakan bentuk *-self* sebagai objek langsung jika subjek dan korban dari kata k
 
 ---
 
-## 4. Strategi Eliminasi Cepat
-1. **Intip 1 Kata Setelah Titik-Titik:** Jika langsung berupa *Noun*, langsung eliminasi selain **Possessive Adjective** (*my, your, their, his, her*).
-2. **Cek Sifat Kata Kerja Belakang:** Jika titik-titik diikuti kata kerja, cek apakah itu aksi manusia (pilih *Subject Pronoun*) atau efek/status benda (pilih *Possessive Pronoun*).
-3. **Uji Kesetaraan Subjek:** Pada kalimat perbandingan, jika subjek depan adalah benda (*proposal, sales, system*), coret pilihan kata ganti orang (*we, they*) di klausa kedua.
+# 🎯 TOEIC Structure: Strategi Eliminasi Cepat (Pronouns Edition)
+
+Materi ini adalah lembar panduan taktis (*cheat sheet*) untuk melakukan eliminasi cepat pada pilihan ganda soal *Pronouns* di TOEIC Part 5, berdasarkan analisis "kursi posisi" setelah titik-titik.
+
+---
+
+### 4. Strategi Eliminasi Cepat (Bulletproof Version)
+
+#### 1. Intip 1 Kata Setelah Titik-Titik (Kondisi Noun vs Tanpa Noun)
+
+* **Kondisi A (ADA Noun setelah titik-titik):**
+  * *Tindakan:* **MUTLAK** eliminasi semua pilihan selain **Possessive Adjective** (`my, your, their, his, her, its`).
+  * *Pola:* `_______ + Noun` ➡️ `[Possessive Adjective] + Noun`
+  * *Contoh:* *...their effectiveness remains limited.* (Kata *effectiveness* adalah *Noun*).
+* **Kondisi B (TIDAK ADA Noun setelah titik-titik / Berdiri Mandiri):**
+  * *Tindakan:* Jika bendanya sudah disebutkan di klausa depan/sebelum koma, langsung **eliminasi** pilihan *Possessive Adjective*. Prioritaskan **Possessive Pronoun** (`theirs, ours, yours, hers, mine`) jika konteksnya adalah kepemilikan.
+  * *Pola:* `Clause 1 (Noun) + , + _______ + Verb` ➡️ `[Possessive Pronoun] + Verb`
+  * *Contoh:* *Our sales increased, while theirs dropped.* (*Theirs* berdiri mandiri tanpa diikuti *Noun* lagi karena menggantikan *their sales*).
+
+#### 2. Cek Sifat Kata Kerja Belakang
+
+Jika posisi titik-titik diikuti oleh Kata Kerja (*Verb*), cek karakteristik subjek logis yang dibutuhkan:
+* **Aksi Aktif Manusia:** Jika kata kerjanya berupa tindakan aktif manusia (*insisted, decided, argued, applied*) ➡️ Pilih **Subject Pronoun** (`they, we, he, she, I, you`).
+* **Efek / Status Benda:** Jika kata kerjanya berupa hasil/status benda (*decreased, dropped, is located, generated*) ➡️ Pilih **Possessive Pronoun** (`theirs, ours, yours`) jika konteksnya sedang membandingkan hak milik benda dari klausa depan.
+
+#### 3. Uji Kesetaraan Subjek & Deteksi Objek (Tambahan Krusial)
+
+* **Uji Kesetaraan (Kalimat Perbandingan):** Jika subjek di klausa depan adalah benda mati (*proposal, sales, system*), coret pilihan kata ganti orang (`we, they`) di klausa kedua, kecuali kalimatnya secara jelas mengubah fokus ke pelaku manusia.
+* **Deteksi "By + Ujung Kalimat":** Jika titik-titik berada di posisi paling akhir klausa dan didahului kata depan **by**, langsung **eliminasi** semua opsi selain **Reflexive Pronoun** (`himself, themselves, ourselves, yourself`).
+  * *Pola:* `Subject + Verb + Object + BY + [Reflexive Pronoun]`
+  * *Contoh:* *The designer created the entire brochure by himself.*
 
 ---
