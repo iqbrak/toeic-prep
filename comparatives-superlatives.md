@@ -1,4 +1,4 @@
-# Comparatives & Superlatives (TOEIC Focus)
+# Comparatives & Superlatives
 
 Materi ini menguji kemampuan membedakan tingkat perbandingan berdasarkan jumlah objek yang dibandingkan, jumlah suku kata (*syllable*), serta penggunaan **Adjective vs Adverb**.
 
