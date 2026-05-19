@@ -1,5 +1,4 @@
-# 🎯 Pronouns Mastery (The Core Pillars)
-
+# Pronouns Mastery
 Repository ini berisi rangkuman taktis penggunaan kata ganti (Pronouns) dalam bahasa Inggris, berfokus pada posisi struktural ("kursi") kalimat dan jebakan paralelisme yang paling sering diuji dalam TOEIC Part 5.
 
 ---
