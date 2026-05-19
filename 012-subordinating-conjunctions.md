@@ -1,12 +1,10 @@
-# 📚 The Ultimate Guide to Subordinating Conjunctions
-> **Author:** Gemini & The Master (You!)  
-> **Topic:** Mastering Cause, Contrast, Purpose, Condition, & Time.
+# Subordinating Conjunctions
 
 Materi ini disusun untuk membedah hubungan antar kalimat (klausa) agar logis, enak dibaca, dan benar secara grammar.
 
 ---
 
-## 🧩 1. Dasar Pemahaman: Struktur Grammar
+## 1. Dasar Pemahaman: Struktur Grammar
 Sebelum masuk ke makna, lo wajib cek apa yang ada di belakang titik-titik soal:
 
 1. **Klausa Lengkap (Subject + Verb):** Pakai konjungsi standar (Because, Although, If, etc.)
@@ -15,7 +13,7 @@ Sebelum masuk ke makna, lo wajib cek apa yang ada di belakang titik-titik soal:
 
 ---
 
-## ⚖️ 2. Lima Pilar Logika (The 5 Pillars)
+## 2. The 5 Pillars
 
 ### A. CAUSE (Alasan / Sebab)
 **Vibe:** Hubungan yang sejalan dan logis. "Kenapa itu terjadi?"
@@ -53,7 +51,7 @@ Sebelum masuk ke makna, lo wajib cek apa yang ada di belakang titik-titik soal:
 
 ---
 
-## 🚀 3. Cheat Sheet: Cara Bedain "Vibe"
+## 3. Cheat Sheet: Cara Bedain "Vibe"
 Jika lo bingung milih kategori, tanya ke diri lo sendiri:
 
 | Pertanyaan | Jenis Konjungsi |
@@ -66,7 +64,7 @@ Jika lo bingung milih kategori, tanya ke diri lo sendiri:
 
 ---
 
-## 💡 4. Trik & Tip Spesial (The "Golden Rules")
+## 4. Trik & Tip Spesial (The "Golden Rules")
 
 1.  **Anti-Will Rule:** Setelah kata waktu (*When, Until, As soon as, etc.*) atau *If/Unless*, **HARAM** hukumnya pakai "Will". Gunakan Present Tense (Verb 1).
     * ❌ *I'll call you when I **will** arrive.*
@@ -79,7 +77,7 @@ Jika lo bingung milih kategori, tanya ke diri lo sendiri:
 
 ---
 
-## 📝 5. Contoh Kalimat Master
+## 5. Contoh Kalimat Master
 * **Cause:** I stayed home **because of** the storm.
 * **Contrast:** **Despite** the storm, I went out.
 * **Purpose:** I stayed home **so that** I could stay dry.
@@ -87,4 +85,3 @@ Jika lo bingung milih kategori, tanya ke diri lo sendiri:
 * **Time:** I will stay home **until** the storm passes.
 
 ---
-**Status:** *Completed & Mastered!* 🚀

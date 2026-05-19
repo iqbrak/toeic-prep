@@ -23,7 +23,7 @@ Perubahan bentuk bergantung pada jumlah ketukan suara (*syllables*):
 
 ---
 
-## 2. Adjective vs Adverb (Poin Krusial TOEIC!) 🚨
+## 2. Adjective vs Adverb (Poin Krusial) 
 
 Ini adalah jebakan paling sering di TOEIC. Perhatikan apa yang sedang dibandingkan:
 
@@ -82,7 +82,7 @@ Jika ingin membandingkan sesuatu yang "lebih rendah" atau "kurang":
 
 ---
 
-## 6. TOEIC Quick Tricks 🚀
+## 6. TOEIC Quick Tricks
 
 Dalam soal *Incomplete Sentences*, gunakan tanda-tanda ini untuk eliminasi cepat:
 

@@ -40,13 +40,13 @@ Jangan gunakan koma jika FANBOYS menghubungkan dua kata kerja yang berbagi **sat
 
 ## 3. Logika Khusus: Jangan Sampai Tertukar! 
 
-### 💡 For vs. So
+### For vs. So
 * **For (Sebab):** Kalimat kedua adalah alasan.
     * *I am happy, **for** I passed the exam.* (Senang karena lulus).
 * **So (Akibat):** Kalimat kedua adalah hasil.
     * *I passed the exam, **so** I am happy.* (Lulus maka senang).
 
-### 💡 But vs. Yet
+### But vs. Yet
 * **But:** Kontras yang biasa terjadi.
     * *I like him, **but** I don't like his brother.*
 * **Yet:** Kontras yang kuat, tidak terduga, atau ironis.
@@ -68,7 +68,7 @@ Jangan gunakan koma jika FANBOYS menghubungkan dua kata kerja yang berbagi **sat
 
 ---
 
-## 5. Tips Cepat Ujian 🚀
+## 5. Tips Cepat
 
 1.  **Cek Inversi:** Jika ada susunan `... nor do I ...` atau `... nor is he ...`, itu tanda penggunaan `Nor` yang benar.
 2.  **Cek Subjek Kedua:** Lihat setelah kata hubung. Jika ada subjek baru (seperti *I, you, he, the car*), pastikan ada **koma** sebelumnya.
